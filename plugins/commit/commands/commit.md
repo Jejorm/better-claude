@@ -14,7 +14,7 @@ First, ask with AskUserQuestion (one question, header "Commit", single select) w
 2. **Commit only**: commit on the current branch, no push.
 3. **Commit on a new branch**: create a branch, commit there, then push it.
 
-If the question cannot be asked, do commit + push.
+If the question cannot be asked, stop: do not commit or push. Show the proposed commits and ask in your reply which option to use.
 
 Commit on the current branch, whatever it is, `main` or the default branch included: the user chose this, so never create or switch branches unless they picked **Commit on a new branch**. For that one, name the branch after the changes (`type/short-summary`, e.g. `feat/side-panel`) and create it with `git switch -c` before the first commit.
 
