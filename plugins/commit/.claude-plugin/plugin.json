@@ -1,7 +1,7 @@
 {
   "name": "commit",
-  "version": "0.3.2",
-  "description": "/commit asks whether to commit and push, only commit, or commit on a new branch, then splits your changes into Conventional Commits, one per logical group, on the branch you are on. Runs on Haiku 5.5.",
+  "version": "0.4.0",
+  "description": "/commit asks whether to push or only commit, then splits your changes into Conventional Commits, one per logical group. On the default branch it creates a new branch first. Runs on Haiku 5.5.",
   "author": {
     "name": "Miguel Ángel Durán (midudev)",
     "url": "https://github.com/midudev"
@@ -16,6 +16,12 @@
       "title": "Commit language",
       "description": "Language of the commit messages, e.g. English or Spanish. Set it to \"repo\" to follow the language the repository's recent commits use.",
       "default": "English"
+    },
+    "default_branch_repos": {
+      "type": "string",
+      "title": "Repositories that may commit on their default branch",
+      "description": "Comma-separated absolute paths or folder names, e.g. ~/notes, dotfiles. Everywhere else, /commit creates a branch when you are on main, master or the remote's default branch.",
+      "default": ""
     }
   }
 }
